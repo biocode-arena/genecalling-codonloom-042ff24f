@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "042ff24f52c3a5ecf7727026feb93b91ea6676bf21036986ad1a2ffb4a66285f",
+  "bench": "genecalling",
+  "provenance": {
+    "backend": "agy",
+    "cli_version": "1.6.1",
+    "context": "none",
+    "development_id": "20261218T192329081102_genecalling_agy_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "1adbd1e1d444e9f2dbb9a16e54f4ffe4e33319e86a11d7f45aab87ba4979fb77",
+    "mode": "agent",
+    "model": "gemini-helium-xhigh",
+    "prompt_sha256": "8d7d5ef669cca63c4d83c47f9f806fb94aef2de180db849a7b5948c5b338c5c8",
+    "reasoning_effort": null
+  },
+  "schema_version": 1,
+  "software": "CodonLoom"
+}
